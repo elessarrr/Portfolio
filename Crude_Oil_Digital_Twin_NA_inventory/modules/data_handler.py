@@ -112,7 +112,7 @@ def load_crude_oil_data() -> Optional[Dict]:
 def load_wti_price_data(start_date: str, end_date: str) -> Optional[pd.DataFrame]:
     """Load WTI crude oil price data from EIA API"""
     try:
-        api_key = 'nsH8duWHIP4GA3eL1RgSoWh8my1gGOBpfzqyIeKp'
+        api_key = st.secrets["api_key"]
         url = "https://api.eia.gov/v2/petroleum/pri/spt/data/"
         
         params = {
